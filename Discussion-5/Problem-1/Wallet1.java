@@ -1,8 +1,8 @@
-class Wallet {
+class wallet {
 
     private double balance;
 
-    Wallet(double balance) {
+    wallet(double balance) {
         this.balance = balance;
     }
 
@@ -19,12 +19,12 @@ class Wallet {
     }
 }
 
-public class Main {
+public class Wallet1 {
 
     public static void main(String[] args) {
 
-        Wallet w1 = new Wallet(1000);
-        Wallet w2 = new Wallet(2000);
+        wallet w1 = new wallet(1000);
+        wallet w2 = new wallet(2000);
 
         w1.deposit(500);
         w2.withdraw(300);
