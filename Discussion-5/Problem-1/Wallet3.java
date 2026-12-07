@@ -40,7 +40,7 @@ class Wallet {
     }
 }
 
-public class Wallet4{
+public class Wallet3{
 
     public static void main(String[] args) {
 
