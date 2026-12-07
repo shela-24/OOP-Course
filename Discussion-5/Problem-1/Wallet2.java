@@ -1,4 +1,4 @@
-class Wallet2 {
+class Wallet {
 
     private double balance;
 
@@ -31,7 +31,7 @@ class Wallet2 {
     }
 }
 
-public class Main {
+public class Wallet2 {
 
     public static void main(String[] args) {
 
