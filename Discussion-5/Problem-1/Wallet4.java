@@ -15,7 +15,7 @@ class Wallet {
     }
 }
 
-public class Wallet5 {
+public class Wallet4{
     static void addBonus(Wallet wallet, double amount) {
 
         wallet.deposit(amount);
